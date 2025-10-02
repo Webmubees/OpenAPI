@@ -1,7 +1,7 @@
 from google import genai
 
 # Initialize the client
-client = genai.Client(api_key="AIzaSyDgSmzjeOf2FNHDSJdqahou3CZCTMuloVQ")
+client = genai.Client(api_key="YOUR API KEY")
 
 # Create a chat session
 chat = client.chats.create(model="gemini-2.5-pro")
